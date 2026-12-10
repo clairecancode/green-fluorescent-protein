@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>References | Green Fluorescent Protein</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#08202a; --deep:#0f3340; --paper:#f1f6f2; --ink:#12262d; --muted:#4a6169;
+  --glow:#8dff5c; --glow-ink:#1f7a2a; --line:#c9d8cf; --card:#ffffff;
+  --hero-bg:#08202a; --hero-ink:#eaf6ee;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--paper:#0b1a20; --ink:#e4f0e8; --muted:#9bb2a8; --glow-ink:#8dff5c; --line:#1f3a44; --card:#10272f;}
+}
+:root[data-theme="dark"]{--paper:#0b1a20; --ink:#e4f0e8; --muted:#9bb2a8; --glow-ink:#8dff5c; --line:#1f3a44; --card:#10272f;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Newsreader',Georgia,serif;font-size:1.15rem;line-height:1.65}
+h1,h2,h3,.nav,.tag{font-family:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.4rem}
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--abyss);color:var(--hero-ink);font-size:.95rem}
+.nav .wrap{display:flex;gap:1.3rem;align-items:center;overflow-x:auto;padding-top:.8rem;padding-bottom:.8rem;white-space:nowrap}
+.nav b{margin-right:auto;font-weight:800}
+.nav a{text-decoration:none;opacity:.8}.nav a:hover,.nav a:focus-visible{opacity:1;color:var(--glow)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--abyss);z-index:10}
+/* hero */
+.hero{background:radial-gradient(ellipse at 70% 45%,#124a3a 0,var(--hero-bg) 60%);color:var(--hero-ink);padding:4.5rem 0 3.5rem;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1;margin:0 0 1.2rem;font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:34rem;font-size:1.3rem;color:#cfe3d6;margin:0 0 1.5rem}
+.hero small{font-family:'Bricolage Grotesque',sans-serif;color:#8fb3a0;font-size:1rem}
+.barrel{width:100%;max-width:380px;justify-self:center;filter:drop-shadow(0 0 28px rgba(141,255,92,.45));animation:pulse 4.5s ease-in-out infinite}
+@keyframes pulse{50%{filter:drop-shadow(0 0 50px rgba(141,255,92,.8))}}
+@media (prefers-reduced-motion:reduce){.barrel{animation:none}html{scroll-behavior:auto}}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.barrel{max-width:240px}}
+/* sections */
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;margin:0 0 .6rem;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:40rem;margin:0 0 2rem}
+.papers{margin-top:1.8rem;padding:.9rem 1.1rem;border-left:4px solid var(--glow);background:var(--card);font-size:1rem;color:var(--muted)}
+.papers strong{color:var(--ink);font-family:'Bricolage Grotesque',sans-serif}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:3px solid var(--line)}
+.timeline li{position:relative;margin:0 0 1.8rem;max-width:42rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.6rem - 9px);top:.55rem;width:15px;height:15px;border-radius:50%;background:var(--glow);box-shadow:0 0 0 4px var(--paper),0 0 14px var(--glow)}
+.timeline h3{margin:0;font-size:1.6rem}
+.timeline p{margin:.2rem 0 0}
+/* applications */
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.app{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.app svg{width:100%;height:90px;margin-bottom:.6rem}
+.app h3{margin:0 0 .4rem;font-size:1.3rem}.app p{margin:0;font-size:1.05rem}
+/* structure */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+@media (max-width:760px){.split{grid-template-columns:1fr}}
+.fig{background:var(--abyss);border-radius:18px;padding:1rem}
+.fig svg{width:100%;height:auto;display:block}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:.9rem 0;border-bottom:1px solid var(--line)}
+.facts li:last-child{border:0}
+.facts b{font-family:'Bricolage Grotesque',sans-serif;color:var(--glow-ink)}
+/* spectrum */
+.scope{background:var(--abyss);color:var(--hero-ink);border-radius:18px;padding:1.4rem;margin-top:1rem}
+.scope svg{width:100%;height:auto;display:block}
+.controls{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin-top:.8rem;font-family:'Bricolage Grotesque',sans-serif}
+.controls input{flex:1 1 220px;accent-color:#8dff5c;min-height:32px}
+.readout{min-height:3.2rem;color:#cfe3d6;font-size:1.05rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:2rem}
+.steps div{border-top:3px solid var(--glow);padding-top:.7rem}
+.steps h3{margin:0 0 .2rem;font-size:1.15rem}.steps p{margin:0;font-size:1.03rem}
+/* tagging */
+.flow{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:1.5rem 0}
+.blk{padding:.9rem 1.1rem;border-radius:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;border:2px solid var(--ink)}
+.blk.g{background:var(--glow);color:#10301a;border-color:var(--glow)}
+.blk.f{background:linear-gradient(90deg,var(--card) 55%,var(--glow) 55%);color:var(--ink)}
+.op{font-size:1.6rem;font-family:'Bricolage Grotesque',sans-serif;color:var(--muted)}
+.callout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:1.5rem 0}
+.callout h3{margin:0 0 .3rem}
+footer{background:var(--abyss);color:#9fbcae;padding:2.5rem 0;font-family:'Bricolage Grotesque',sans-serif;font-size:.95rem}
+a:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+
+.citation{color:var(--muted);font-size:.88em}
+.citation a,.reference-list a,.ref-back{color:var(--glow-ink);text-decoration:underline;text-underline-offset:.18em}
+.research-copy{max-width:73ch;margin-block:1.3rem 1.8rem}
+.research-copy li{margin:.45rem 0}
+.fact-note{font-size:.98rem;color:var(--muted);border-inline-start:3px solid var(--line);padding-inline-start:.85rem}
+.doc-figure{max-width:760px;margin:1.5rem 0}
+.doc-figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:white}
+.doc-figure figcaption{margin-top:.55rem;color:var(--muted)}
+.reference-list{list-style:none;margin:2rem 0;padding:0;max-width:76ch}
+.reference-list li{padding-inline-start:1.7rem;text-indent:-1.7rem;margin-bottom:1rem;scroll-margin-top:6rem;overflow-wrap:anywhere}
+.reference-list li:target{outline:2px solid var(--glow-ink);outline-offset:.4rem;border-radius:3px}
+.spectrum-art{max-width:520px}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Pages"><div class="wrap"><a href="./"><b>GFP</b></a><a href="./">Project</a><a href="references.html" aria-current="page">References</a></div></nav>
+<main><section><div class="wrap">
+  <h1>References</h1>
+  <ul class="reference-list">
+    <li id="abcam">Abcam. (n.d.). <i>GFP (green fluorescent protein): A complete guide</i>. <a href="https://www.abcam.com/en-us/targets/gfp">https://www.abcam.com/en-us/targets/gfp</a></li>
+    <li id="agilent">Agilent Technologies. (2021, July 1). <i>Excitation and emission of green fluorescent proteins</i> (5994-3413EN). <a href="https://www.agilent.com/cs/library/technicaloverviews/public/excitation-and-emission-green-fluorescent-proteins-5994-3413EN-agilent.pdf">https://www.agilent.com/cs/library/technicaloverviews/public/excitation-and-emission-green-fluorescent-proteins-5994-3413EN-agilent.pdf</a></li>
+    <li id="anter">Anter, H. A., Husseiny, S. M., &amp; Mohammed, F. A. (2023). Green fluorescent protein: Discover, structure, purification, applications, and future prospects. <i>Journal of Scientific Research in Science, 40</i>(2), 53–71. <a href="https://journals.ekb.eg/article_331815.html">https://journals.ekb.eg/article_331815.html</a></li>
+    <li id="carolina">Carolina Biological Supply Company. (2024, September 13). <i>How green fluorescent protein is used in research</i>. Carolina Knowledge Center. <a href="https://knowledge.carolina.com/discipline/life-science/ap-biology/how-green-fluorescent-protein-is-used-in-research/">https://knowledge.carolina.com/discipline/life-science/ap-biology/how-green-fluorescent-protein-is-used-in-research/</a></li>
+    <li id="chalfie">Chalfie, M., Tu, Y., Euskirchen, G., Ward, W. W., &amp; Prasher, D. C. (1994). Green fluorescent protein as a marker for gene expression. <i>Science, 263</i>(5148), 802–805. <a href="https://doi.org/10.1126/science.8303295">https://doi.org/10.1126/science.8303295</a></li>
+    <li id="cooney">Cooney, E. (2013, August 15). <i>Glowing proteins: More than a marker</i>. Harvard Medical School. <a href="https://hms.harvard.edu/news/glowing-proteins-more-marker">https://hms.harvard.edu/news/glowing-proteins-more-marker</a></li>
+    <li id="farrar">Farrar, S. (2019, February 26). <i>GFP-tagging in fluorescence microscopy</i>. News Medical. <a href="https://www.news-medical.net/life-sciences/GFP-tagging-in-Fluorescence-Microscopy.aspx">https://www.news-medical.net/life-sciences/GFP-tagging-in-Fluorescence-Microscopy.aspx</a></li>
+    <li id="kanda">Kanda, T., Sullivan, K. F., &amp; Wahl, G. M. (1998). Histone-GFP fusion protein enables sensitive analysis of chromosome dynamics in living mammalian cells. <i>Current Biology, 8</i>(7), 377–385. <a href="https://doi.org/10.1016/S0960-9822(98)70156-3">https://doi.org/10.1016/S0960-9822(98)70156-3</a></li>
+    <li id="misteli">Misteli, T., &amp; Spector, D. L. (1997). Applications of the green fluorescent protein in cell biology and biotechnology. <i>Nature Biotechnology, 15</i>(10), 961–964. <a href="https://doi.org/10.1038/nbt1097-961">https://doi.org/10.1038/nbt1097-961</a></li>
+    <li id="miyawaki">Miyawaki, A., Llopis, J., Heim, R., McCaffery, J. M., Adams, J. A., Ikura, M., &amp; Tsien, R. Y. (1997). Fluorescent indicators for Ca²⁺ based on green fluorescent proteins and calmodulin. <i>Nature, 388</i>(6645), 882–887. <a href="https://doi.org/10.1038/42264">https://doi.org/10.1038/42264</a></li>
+    <li id="prasher">Prasher, D. C., Eckenrode, V. K., Ward, W. W., Prendergast, F. G., &amp; Cormier, M. J. (1992). Primary structure of the <i>Aequorea victoria</i> green-fluorescent protein. <i>Gene, 111</i>(2), 229–233. <a href="https://doi.org/10.1016/0378-1119(92)90691-H">https://doi.org/10.1016/0378-1119(92)90691-H</a></li>
+    <li id="remington">Remington, S. J. (2011). Green fluorescent protein: A perspective. <i>Protein Science, 20</i>(9), 1509–1519. <a href="https://doi.org/10.1002/pro.684">https://doi.org/10.1002/pro.684</a></li>
+    <li id="nobel">Royal Swedish Academy of Sciences. (2008, October 8). <i>The Nobel Prize in Chemistry 2008</i> [Press release]. <a href="https://www.kva.se/en/news/nobelpriset-i-kemi-2008-2/">https://www.kva.se/en/news/nobelpriset-i-kemi-2008-2/</a></li>
+    <li id="shimomura">Shimomura, O., Johnson, F. H., &amp; Saiga, Y. (1962). Extraction, purification and properties of aequorin, a bioluminescent protein from the luminous hydromedusan, <i>Aequorea</i>. <i>Journal of Cellular and Comparative Physiology, 59</i>(3), 223–239. <a href="https://doi.org/10.1002/jcp.1030590302">https://doi.org/10.1002/jcp.1030590302</a></li>
+    <li id="tsien">Tsien, R. Y. (1998). The green fluorescent protein. <i>Annual Review of Biochemistry, 67</i>, 509–544. <a href="https://doi.org/10.1146/annurev.biochem.67.1.509">https://doi.org/10.1146/annurev.biochem.67.1.509</a></li>
+    <li id="yang">Yang, F., Moss, L. G., &amp; Phillips, G. N., Jr. (1997). <i>Structure of green fluorescent protein</i> (PDB ID 1GFL) [Data set]. Protein Data Bank. <a href="https://doi.org/10.2210/pdb1GFL/pdb">https://doi.org/10.2210/pdb1GFL/pdb</a></li>
+  </ul>
+  <a class="ref-back" href="./">Back to the GFP project</a>
+</div></section></main>
+<footer><div class="wrap">BMC Final Project &middot; Claire, Amritha, and Fiza</div></footer>
+</body>
+</html>

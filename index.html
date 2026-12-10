@@ -85,56 +85,72 @@ section h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;margin:0 0 .6rem;l
 .callout h3{margin:0 0 .3rem}
 footer{background:var(--abyss);color:#9fbcae;padding:2.5rem 0;font-family:'Bricolage Grotesque',sans-serif;font-size:.95rem}
 a:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+
+.citation{color:var(--muted);font-size:.88em}
+.citation a,.reference-list a,.ref-back{color:var(--glow-ink);text-decoration:underline;text-underline-offset:.18em}
+.research-copy{max-width:73ch;margin-block:1.3rem 1.8rem}
+.research-copy li{margin:.45rem 0}
+.fact-note{font-size:.98rem;color:var(--muted);border-inline-start:3px solid var(--line);padding-inline-start:.85rem}
+.doc-figure{max-width:760px;margin:1.5rem 0}
+.doc-figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:white}
+.doc-figure figcaption{margin-top:.55rem;color:var(--muted)}
+.reference-list{list-style:none;margin:2rem 0;padding:0;max-width:76ch}
+.reference-list li{padding-inline-start:1.7rem;text-indent:-1.7rem;margin-bottom:1rem;scroll-margin-top:6rem;overflow-wrap:anywhere}
+.reference-list li:target{outline:2px solid var(--glow-ink);outline-offset:.4rem;border-radius:3px}
+.spectrum-art{max-width:520px}
 </style>
 </head>
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap">
-  <b>GFP</b><a href="#discovery">Discovery</a><a href="#research">Research uses</a><a href="#structure">Structure</a><a href="#glow">How it glows</a><a href="#tagging">Tagging</a>
+  <b>GFP</b><a href="#discovery">Discovery</a><a href="#research">Research uses</a><a href="#structure">Structure</a><a href="#glow">How it glows</a><a href="#tagging">Tagging</a><a href="references.html">References</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
     <h1>Green Fluorescent Protein</h1>
     <p>A protein from a glowing jellyfish that lets scientists watch genes, chromosomes and proteins at work inside living cells.</p>
-    <small>BMC Final Project &middot; [Add your names here]</small>
+    <small>BMC Final Project &middot; Claire, Amritha, and Fiza</small>
   </div>
   <svg class="barrel" id="heroBarrel" viewBox="0 0 200 260" role="img" aria-label="Glowing GFP beta barrel"></svg>
 </div></header>
 
 <main>
 <section id="discovery"><div class="wrap">
-  <h2>Discovery and background</h2>
+  <h2>Discovery + Background of GFP</h2>
+  <div class="research-copy"><p>Martin Chalfie and Roger Tsien were awarded the Nobel Prize in Chemistry for the discovery and development of the green fluorescent protein on December 10, 2008. Since the development, the protein, which comes from a jellyfish, is one of the most useful tools in science, assisting in medicinal applications. The protein itself was expressed in E. coli and C. elegans by Martin Chalfie, and Roger Tsien was credited for developing the palette of fluorescent proteins meant for application <span class="citation">(<a href="references.html#chalfie">Chalfie et al., 1994</a>; <a href="references.html#tsien">Tsien, 1998</a>)</span>.</p><p class="fact-note"><strong>Source note</strong> The 2008 Nobel Prize in Chemistry was shared by Osamu Shimomura, Martin Chalfie, and Roger Y. Tsien <span class="citation">(<a href="references.html#nobel">Royal Swedish Academy of Sciences, 2008</a>)</span>.</p></div>
   <p class="lede">Three research teams, over thirty years, turned a jellyfish&rsquo;s glow into a tool for biology.</p>
   <ol class="timeline">
-    <li><h3>1962</h3><p>Osamu Shimomura and his team reported finding GFP while studying the glow of an <em>Aequorea</em> jellyfish.</p></li>
-    <li><h3>1992</h3><p>Douglas Prasher&rsquo;s team published the DNA sequence for GFP, giving other scientists the instructions for making it.</p></li>
-    <li><h3>1994</h3><p>Martin Chalfie&rsquo;s team showed that bacteria and roundworms could make GFP and fluoresce when given the jellyfish gene.</p></li>
+    <li><h3>1962</h3><p>Osamu Shimomura and his team reported finding GFP while studying the glow of an <em>Aequorea</em> jellyfish <span class="citation">(<a href="references.html#shimomura">Shimomura et al., 1962</a>)</span>.</p></li>
+    <li><h3>1992</h3><p>Douglas Prasher&rsquo;s team published the DNA sequence for GFP, giving other scientists the instructions for making it <span class="citation">(<a href="references.html#prasher">Prasher et al., 1992</a>)</span>.</p></li>
+    <li><h3>1994</h3><p>Martin Chalfie&rsquo;s team showed that bacteria and roundworms could make GFP and fluoresce when given the jellyfish gene <span class="citation">(<a href="references.html#chalfie">Chalfie et al., 1994</a>)</span>.</p></li>
   </ol>
-  <div class="papers"><strong>Papers:</strong> Shimomura and colleagues, 1962 &middot; Prasher and colleagues, 1992 &middot; Chalfie and colleagues, 1994</div>
+  
 </div></section>
 
 <section id="research"><div class="wrap">
-  <h2>Applications in research</h2>
+  <h2>Applications in Research</h2>
+  <div class="research-copy"><p>Green fluorescent proteins are quite new in emergence, providing opportunities for intact living cells and organisms in cell biology and biomedicine. In research, it can be used for monitoring gene expression. It also has a lot of potential in many biological screens. Because of their green glow, the protein has a unique function of showcasing how cells behave within organisms, making it specifically useful for many biological experiments. Without needing extra chemicals or enzymes to work, the green fluorescent protein is used all over the world to better medicine, helping cell sorting for drug screening, labeling dangerous cells, and reporting changes in cellular conditions <span class="citation">(<a href="references.html#misteli">Misteli &amp; Spector, 1997</a>)</span>.</p></div>
   <p class="lede">Because GFP can be built into living cells, it works as a light you can switch on inside them.</p>
   <div class="apps">
     <article class="app">
       <svg viewBox="0 0 240 90" aria-hidden="true"><rect x="10" y="20" width="50" height="50" rx="10" fill="none" stroke="currentColor" opacity=".35"/><rect x="95" y="20" width="50" height="50" rx="10" fill="#8dff5c" style="filter:drop-shadow(0 0 8px #8dff5c)"/><rect x="180" y="20" width="50" height="50" rx="10" fill="none" stroke="currentColor" opacity=".35"/></svg>
-      <h3>See where a gene is active</h3><p>Put GFP under the same genetic controls as the gene being studied, then look for which cells light up.</p>
+      <h3>See where a gene is active</h3><p>Put GFP under the same genetic controls as the gene being studied, then look for which cells light up <span class="citation">(<a href="references.html#chalfie">Chalfie et al., 1994</a>)</span>.</p>
     </article>
     <article class="app">
       <svg viewBox="0 0 240 90" aria-hidden="true"><circle cx="120" cy="45" r="32" fill="none" stroke="currentColor" opacity=".35" stroke-width="2"/><path d="M105 25 L135 25 M105 45 L135 45 M105 65 L135 65" stroke="#8dff5c" stroke-width="5" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #8dff5c)"/><circle cx="45" cy="45" r="14" fill="none" stroke="currentColor" opacity=".25"/><circle cx="195" cy="45" r="14" fill="none" stroke="currentColor" opacity=".25"/></svg>
-      <h3>Watch cells divide</h3><p>Label chromosomes with GFP so their movement can be followed as they separate into two daughter cells.</p>
+      <h3>Watch cells divide</h3><p>Label chromosomes with GFP so their movement can be followed as they separate into two daughter cells <span class="citation">(<a href="references.html#kanda">Kanda et al., 1998</a>)</span>.</p>
     </article>
     <article class="app">
       <svg viewBox="0 0 240 90" aria-hidden="true"><path d="M10 60 Q40 60 60 40 T110 40 T160 20 T230 30" fill="none" stroke="#8dff5c" stroke-width="4" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #8dff5c)"/><line x1="10" y1="80" x2="230" y2="80" stroke="currentColor" opacity=".3"/></svg>
-      <h3>Track calcium signals</h3><p>Use GFP variants in a sensor that changes its fluorescence as calcium levels rise or fall.</p>
+      <h3>Track calcium signals</h3><p>Use GFP variants in a sensor that changes its fluorescence as calcium levels rise or fall <span class="citation">(<a href="references.html#miyawaki">Miyawaki et al., 1997</a>)</span>.</p>
     </article>
   </div>
-  <div class="papers"><strong>Papers:</strong> Gene activity in bacteria and roundworms &middot; Chromosome movement in living cells &middot; Fluorescent calcium sensors</div>
+  
 </div></section>
 
 <section id="structure"><div class="wrap">
-  <h2>Molecular structure</h2>
+  <h2>Molecular Structures</h2>
+  <div class="research-copy"><p>The shape of GFP is in the form of a cylinder. It’s made up of 11 strands of beta-sheet (β-sheet) and an alpha helix (α-helix) in the middle. The β-sheet acts as a protective barrier for the central alpha helix that produces the green fluorescence.At the ends of the protein, are smaller helical segments, which seal off the top and bottom of the protein. This custom fold of cylindrical shape is named as beta-can. It has 238 amino acids, and the three central amino acids (Ser65, Tyr66, and Gly67) react with oxygen to form the glowing chromophore or the green fluorescent protein <span class="citation">(<a href="references.html#abcam">Abcam, n.d.</a>; <a href="references.html#yang">Yang et al., 1997</a>)</span>.</p></div>
   <p class="lede">GFP&rsquo;s shape protects the part that glows.</p>
   <div class="split">
     <div class="fig"><svg id="structBarrel" viewBox="0 0 300 340" role="img" aria-label="Diagram of a beta barrel with a central helix and chromophore"></svg></div>
@@ -144,11 +160,12 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset
       <li>Three amino acids in that helix, <b>Ser65, Tyr66 and Gly67</b>, react to form the chromophore, the part of GFP that absorbs and gives off light.</li>
     </ul>
   </div>
-  <div class="papers"><strong>Paper and visual:</strong> Crystal structure of GFP &middot; Rotatable 3D model of GFP</div>
+  <figure class="doc-figure"><img src="gfp-beta-barrel.webp" alt="Diagram showing a beta barrel and a chromophore coming together in GFP" loading="lazy" decoding="async"><figcaption>GFP beta barrel and chromophore <span class="citation">(<a href="references.html#abcam">Abcam, n.d.</a>)</span>.</figcaption></figure><figure class="doc-figure"><img src="gfp-structure-figure.webp" alt="Hand-drawn side and top views of green fluorescent protein" loading="lazy" decoding="async"><figcaption><strong>Fig. 1:</strong> Structure of a Green Fluorescent Protein <span class="citation">(<a href="references.html#anter">Anter et al., 2023</a>)</span>.</figcaption></figure>
 </div></section>
 
 <section id="glow"><div class="wrap">
-  <h2>How GFP glows green</h2>
+  <h2>How GFP Glows Green:</h2>
+  <div class="research-copy"><p>GFP follows a two part process to produce its glow.</p><ol><li>GFP folds into its beta can shape, with the center of the structure holding Serine 65, Tyrosine 66, and Glycine 6.</li><li>The amino acids then fold and bend with each other, causing the formation of a closed ring structure and the release of water <span class="citation">(<a href="references.html#remington">Remington, 2011</a>)</span>.</li><li>Oxygen reacts with the amino acids in the chromophore and links with light sensitive electrons inside the center. (Only oxygen) <span class="citation">(<a href="references.html#remington">Remington, 2011</a>)</span></li><li>UV light targeted at the chromophore allows the for the green fluorescence light to glow <span class="citation">(<a href="references.html#tsien">Tsien, 1998</a>)</span></li></ol><p class="fact-note"><strong>Source note</strong> The chromophore forms from Ser65, Tyr66, and Gly67 <span class="citation">(<a href="references.html#abcam">Abcam, n.d.</a>; <a href="references.html#remington">Remington, 2011</a>)</span>.</p></div>
   <p class="lede">Drag the slider to change the color of the light hitting original jellyfish GFP and see how strongly it absorbs that light. The green emission stays near 508 nm.</p>
   <div class="scope">
     <svg id="spec" viewBox="0 0 640 260" role="img" aria-label="Absorption and emission spectrum of GFP"></svg>
@@ -159,33 +176,34 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset
     <p class="readout" id="readout" aria-live="polite"></p>
   </div>
   <div class="steps">
-    <div><h3>1. Fold and mature</h3><p>After GFP folds, oxygen helps the chromophore finish forming.</p></div>
-    <div><h3>2. Absorb light</h3><p>The chromophore absorbs energy from incoming light, most strongly near 395 nm and also near 475 nm.</p></div>
-    <div><h3>3. Release green</h3><p>As the chromophore returns to a lower energy state, it releases some of that energy as green light around 508 nm.</p></div>
+    <div><h3>1. Fold and mature</h3><p>After GFP folds, oxygen helps the chromophore finish forming <span class="citation">(<a href="references.html#remington">Remington, 2011</a>)</span>.</p></div>
+    <div><h3>2. Absorb light</h3><p>The chromophore absorbs energy from incoming light, most strongly near 395 nm and also near 475 nm <span class="citation">(<a href="references.html#tsien">Tsien, 1998</a>)</span>.</p></div>
+    <div><h3>3. Release green</h3><p>As the chromophore returns to a lower energy state, it releases some of that energy as green light around 508 nm <span class="citation">(<a href="references.html#tsien">Tsien, 1998</a>)</span>.</p></div>
   </div>
-  <div class="papers"><strong>Papers:</strong> How the chromophore forms &middot; Why GFP absorbs light at two different wavelengths</div>
+  <div class="spectrum-art"><figure class="doc-figure"><img src="gfp-spectra-figure.webp" alt="Hand-drawn excitation and emission curves for EGFP, wild-type GFP, and EBFP" loading="lazy" decoding="async"><figcaption><strong>Fig. 2:</strong> Excitation and Emission Spectra of GFP Variants <span class="citation">(<a href="references.html#agilent">Agilent Technologies, 2021</a>)</span>.</figcaption></figure></div><div class="research-copy"><p>*Excitation: the light shined onto the protein to energize it → light (at a specific wavelength) bumps electrons in chromophore (light absorbing structure within protein) into a higher-energy state <span class="citation">(<a href="references.html#anter">Anter et al., 2023</a>)</span></p><p>Emission: Green light given off immediately after → the electrons drop back down from excited state and release excess energy as a green light* <span class="citation">(<a href="references.html#anter">Anter et al., 2023</a>)</span></p></div>
 </div></section>
 
 <section id="tagging"><div class="wrap">
-  <h2>Using GFP to tag proteins</h2>
+  <h2>Using GFP to Tag Proteins:</h2>
+  <div class="research-copy"><h3>Fuse GFP gene to gene of target protein:</h3><h4>Steps</h4><ol><li>Use gene editing to attach GFP’s coding sequence to N-terminus (start) or C-terminus (end) of target protein’s gene <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>)</span></li><li>The DNA is delivered into cells through transfection, genome integration, or viral vectors <span class="citation">(<a href="references.html#carolina">Carolina Biological Supply Company, 2024</a>; <a href="references.html#farrar">Farrar, 2019</a>)</span></li><li>Cell manufactures a single fusion protein (target protein + GFP) <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>; <a href="references.html#misteli">Misteli &amp; Spector, 1997</a>)</span></li><li>GFP folds into structure (Fig. 1) → shining blue/UV light causes green glow <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>)</span></li></ol><h3>Function of tagging</h3><ul><li>Can track location/movement under a fluorescence microscope <span class="citation">(<a href="references.html#cooney">Cooney, 2013</a>; <a href="references.html#farrar">Farrar, 2019</a>)</span></li><li>Using color shifted variants (fluorescent proteins that turn yellow, cyan, or red) scientists tag two proteins at the same time and compare results <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>; <a href="references.html#tsien">Tsien, 1998</a>)</span></li><li>Can use to measure distance/interaction between proteins <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>)</span></li><li>By using anti-GFP antibodies, scientist can grab the GFP tag, isolating the fusion protein from cell extraction <span class="citation">(<a href="references.html#abcam">Abcam, n.d.</a>)</span></li></ul></div>
   <p class="lede">Joining GFP to another protein makes that protein visible wherever it goes.</p>
   <div class="flow" role="img" aria-label="Gene for your protein plus GFP gene makes a fusion protein">
     <span class="blk">DNA for your protein</span><span class="op">+</span><span class="blk g">DNA for GFP</span><span class="op">&rarr;</span><span class="blk f">One fusion protein</span>
   </div>
-  <p>Researchers join the DNA instructions for GFP to the instructions for the protein they want to track. The cell makes both parts as one fusion protein, so the green signal shows where the tagged protein goes.</p>
+  <p>Researchers join the DNA instructions for GFP to the instructions for the protein they want to track. The cell makes both parts as one fusion protein, so the green signal shows where the tagged protein goes <span class="citation">(<a href="references.html#farrar">Farrar, 2019</a>)</span>.</p>
   <div class="callout">
     <h3>Example: histone H2B</h3>
-    <p style="margin:0">Researchers attached GFP to histone H2B, a protein that helps package DNA, and watched chromosomes move during cell division.</p>
+    <p style="margin:0">Researchers attached GFP to histone H2B, a protein that helps package DNA, and watched chromosomes move during cell division <span class="citation">(<a href="references.html#kanda">Kanda et al., 1998</a>)</span>.</p>
   </div>
   <div class="callout">
     <h3>Always check the tag</h3>
-    <p style="margin:0">Adding GFP can change how a protein behaves, so researchers check that the tagged protein still goes to the right place and does its usual job.</p>
+    <p style="margin:0">Adding GFP can change how a protein behaves, so researchers check that the tagged protein still goes to the right place and does its usual job <span class="citation">(<a href="references.html#misteli">Misteli &amp; Spector, 1997</a>)</span>.</p>
   </div>
-  <div class="papers"><strong>Papers:</strong> The histone H2B tagging experiment &middot; How scientists design and check fluorescent protein tags</div>
+  
 </div></section>
 </main>
 
-<footer><div class="wrap">BMC Final Project &middot; Green Fluorescent Protein &middot; [Add your names and course info here]</div></footer>
+<footer><div class="wrap">BMC Final Project &middot; Green Fluorescent Protein &middot; Claire, Amritha, and Fiza</div></footer>
 
 <script>
 (function(){
